@@ -7,17 +7,21 @@
 <!--
   Esta pasta existe só para o endereço sem "#" funcionar.
 
-  O site é uma página só, com roteamento por âncora: as regras vivem em
-  /#/regras. Só que ninguém digita o "#" — quem cola o endereço num chat ou
+  O site é uma página só: as regras vivem numa seção da página inicial,
+  em /#regras. Só que ninguém digita o "#" — quem cola o endereço num chat ou
   numa descrição de vídeo escreve gamescraft.com.br/regras, e isso dava 404.
+
+  As regras já moraram numa rota própria, /#/regras, com uma página só delas.
+  A íntegra passou para a página inicial, a rota deixou de existir, e este
+  redirecionador agora aponta para a seção.
 
   O GitHub Pages serve esta pasta como /regras e como /regras/, então as duas
   formas passam a cair no lugar certo. A troca é feita pelo script; o
   http-equiv fica como reserva para quem estiver com script desligado, e o
   link abaixo para quem não tiver nem isso.
 -->
-<meta http-equiv="refresh" content="0; url=/#/regras">
-<link rel="canonical" href="https://gamescraft.com.br/#/regras">
+<meta http-equiv="refresh" content="0; url=/#regras">
+<link rel="canonical" href="https://gamescraft.com.br/#regras">
 <style>
   :root { color-scheme: light dark; }
   body {
@@ -36,7 +40,7 @@
 </head>
 <body>
   <p>Levando você às regras…<br>
-    <a href="/#/regras">Clique aqui se não for sozinho.</a></p>
-  <script>location.replace("/#/regras");</script>
+    <a href="/#regras">Clique aqui se não for sozinho.</a></p>
+  <script>location.replace("/#regras");</script>
 </body>
 </html>
